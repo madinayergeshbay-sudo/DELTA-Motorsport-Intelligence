@@ -12,7 +12,7 @@ FastAPI와 Streamlit을 활용한 AI·데이터 분석 통합 웹 애플리케�
 
 - [GitHub 소스코드](https://github.com/madinayergeshbay-sudo/DELTA-Motorsport-Intelligence)
 - [Docker Hub 저장소](https://hub.docker.com/r/2555048/delta-motorsport) — 이미지 태그 `1.0` (업로드 완료 후 사용 가능)
-- 로컬 웹 서비스: http://127.0.0.1:8501
+- 로컬 웹 서비스: https://delta-frontend-h68j.onrender.com/
 - FastAPI Swagger: http://127.0.0.1:8001/docs
 - 외부 접속 URL: 별도 클라우드 배포 필요
 
